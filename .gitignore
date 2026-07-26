@@ -1,0 +1,13 @@
+node_modules/
+build/
+.gradle/
+.idea/
+*.apk
+*.zip
+*.exe
+*.dll
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db
